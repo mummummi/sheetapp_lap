@@ -208,7 +208,7 @@ body.present .endbar{display:flex}
   <div class="grp">3차시 · 학생 상담 키오스크</div>
   <a class="nav-a" href="#ch-2" data-i="2"><span class="no" style="background:var(--c2)">2</span>실습 1 시트 만들기<span class="ok">✔</span></a>
   <a class="nav-a" href="#ch-3" data-i="3"><span class="no" style="background:var(--c3)">3</span>실습 2 AI에게 부탁<span class="ok">✔</span></a>
-  <a class="nav-a" href="#ch-4" data-i="4"><span class="no" style="background:var(--c4)">4</span>실습 3 붙여 넣고 배포<span class="ok">✔</span></a>
+  <a class="nav-a" href="#ch-4" data-i="4"><span class="no" style="background:var(--c4)">4</span>실습 3 배포 → GitHub<span class="ok">✔</span></a>
   <div class="grp">4차시 · 교직원 연수 등록부</div>
   <a class="nav-a" href="#ch-5" data-i="5"><span class="no" style="background:var(--c5)">5</span>실습 4 시트 세 장<span class="ok">✔</span></a>
   <a class="nav-a" href="#ch-6" data-i="6"><span class="no" style="background:var(--c6)">6</span>실습 5 등록부 부탁<span class="ok">✔</span></a>
@@ -231,7 +231,7 @@ body.present .endbar{display:flex}
         <a class="chip" href="#ch-1"><b style="background:var(--c1)">LV.1</b>이론</a>
         <a class="chip" href="#ch-2"><b style="background:var(--c2)">LV.2</b>상담 시트</a>
         <a class="chip" href="#ch-3"><b style="background:var(--c3)">LV.3</b>키오스크 부탁</a>
-        <a class="chip" href="#ch-4"><b style="background:var(--c4)">LV.4</b>배포</a>
+        <a class="chip" href="#ch-4"><b style="background:var(--c4)">LV.4</b>배포 → GitHub</a>
         <a class="chip" href="#ch-5"><b style="background:var(--c5)">LV.5</b>등록부 시트</a>
         <a class="chip" href="#ch-6"><b style="background:var(--c6)">LV.6</b>등록부 부탁</a>
         <a class="chip" href="#ch-7"><b style="background:var(--c7)">LV.7</b>검증</a>
@@ -312,7 +312,7 @@ body.present .endbar{display:flex}
     <div class="card"><h3>🌐 1·2차시 · GitHub Pages만</h3><p>기록이 <b>입력한 그 기기의 브라우저 안</b>에 저장돼요.<br>학생 20명이 각자 입력하면 기록이 20개 기기에 흩어져 선생님은 볼 수 없고, 방문 기록을 지우거나 기기를 바꾸면 사라져요.<br><b>→ 타이머·점수판처럼 혼자 쓰는 도구에 딱 좋아요.</b></p></div>
     <div class="card" style="border:3px solid var(--blue)"><h3>⚙️ 3·4차시 · + Apps Script + 시트</h3><p>누가 어느 기기에서 입력해도 <b>선생님의 구글 시트 한 곳</b>에 모여요.<br>정렬·필터·엑셀로 바로 활용하고, 명단 불러오기·중복 확인·미등록자 현황판도 만들 수 있어요. 무료이고 서버 설치도 없어요.<br><b>→ 여럿이 내고 내가 모아 보는 업무 앱에 필요해요.</b></p></div>
   </div>
-  <p class="sub" style="margin-top:10px">💡 GitHub Pages는 버리지 않아요. 실습 7–8처럼 <b>화면(index.html)만</b> GitHub Pages에 올리고, 저장은 Apps Script에 맡기면 둘의 장점을 함께 쓸 수 있어요.</p>
+  <p class="sub" style="margin-top:10px">💡 GitHub Pages는 버리지 않아요. 오늘 실습 3-2·실습 8처럼 <b>화면(index.html)만</b> GitHub Pages에 올리고, 저장은 Apps Script에 맡기면 둘의 장점을 함께 쓸 수 있어요.</p>
 
   <h2 class="sec">AI에게 잘 부탁하는 5요소</h2>
   <table class="t">
@@ -414,8 +414,8 @@ body.present .endbar{display:flex}
 </section>
 
 <!-- ================= 4 실습3 ================= -->
-<section class="ch" id="ch-4" data-i="4" data-name="실습 3 붙여 넣고 배포">
-  <div class="chead"><div class="bigno">04</div><div><span class="lvchip" style="background:var(--c4);color:var(--navy)">LV.4 · 3차시</span><h1>실습 3 붙여 넣고 웹앱으로 배포</h1><p class="sub">한 단계씩 체크하며 따라오세요.</p></div><button class="done-btn" data-done="4">다 했어요</button></div>
+<section class="ch" id="ch-4" data-i="4" data-name="실습 3 배포 → GitHub Pages">
+  <div class="chead"><div class="bigno">04</div><div><span class="lvchip" style="background:var(--c4);color:var(--navy)">LV.4 · 3차시</span><h1>실습 3 Apps Script 배포 → GitHub Pages</h1><p class="sub">먼저 Apps Script 주소로 동작을 확인하고, 신청 화면을 GitHub Pages에 올려 학교에 공유합니다.</p></div><button class="done-btn" data-done="4">다 했어요</button></div>
   <div class="twocol">
     <div class="steps" id="deploySteps">
       <label class="step"><input type="checkbox" style="display:none"><div class="n">1</div><div><h3>Code.gs에 붙여 넣기</h3><p>원래 있던 내용을 모두 지우고 AI가 준 Code.gs를 붙여 넣기</p></div></label>
@@ -444,6 +444,54 @@ body.present .endbar{display:flex}
   <details><summary>빨간 오류 문구가 나와요</summary><div class="dbody">문구를 그대로 복사해서 AI에게 "이렇게 나와"라고 보내세요. 아래 버튼으로 부탁 문장을 복사할 수 있어요.<div style="margin-top:10px"><button class="go light" data-copytext="방금 준 코드를 배포했더니 아래 오류가 나와. 원인을 쉽게 설명하고, 고친 전체 코드를 다시 줘. 시트 이름은 '상담신청', 열은 [신청일시, 학년반, 이름, 대상, 분류, 처리상태] 순서야.&#10;오류: (여기에 오류 문구 붙여 넣기)">📋 오류 부탁 문장 복사</button></div></div></details>
   <details><summary>폰에서 "현재 파일을 열 수 없습니다"가 떠요</summary><div class="dbody">대부분 폰 브라우저에 <b>구글 계정이 여러 개</b> 로그인된 경우예요. 시크릿(비밀) 창으로 열어 보세요. 그래도 안 되면 [배포 관리]에서 액세스가 <b>모든 사용자</b>인지, 주소가 <b>…/exec</b>로 끝나는지(…/dev는 만든 사람만) 확인하세요. 화면을 GitHub Pages에 올리면 이 문제가 생기지 않아요.</div></details>
   <details><summary>학교 계정에서 Apps Script 메뉴가 안 보여요</summary><div class="dbody">관리자가 막아 둔 경우입니다. 개인 구글 계정으로 시트를 새로 만들어 진행하세요.</div></details>
+
+  <h2 class="sec">이어서 · GitHub Pages로 학교에 배포하기</h2>
+  <div class="grid2">
+    <div class="card"><h3>⚙️ Apps Script 주소만 쓸 때</h3><p style="font-family:ui-monospace,monospace;font-size:.82rem;color:var(--navy);margin:4px 0 8px">script.google.com/macros/s/AKfycbx…(70자 넘게)…/exec</p><ul style="padding-left:18px"><li>주소가 길어 메신저·QR이 지저분해요</li><li>개인 계정이면 화면 위에 'Apps Script 사용자가 만든 앱' 안내가 붙어요</li><li>폰에 구글 계정이 여러 개면 "현재 파일을 열 수 없습니다"가 뜨기도 해요</li></ul></div>
+    <div class="card" style="border:2px solid #2F6FD1"><h3>🌐 GitHub Pages로 올렸을 때</h3><p style="font-weight:900;color:var(--navy);margin:4px 0 8px">아이디.github.io/jisan-counsel</p><ul style="padding-left:18px"><li>짧은 주소, 깔끔한 QR</li><li>안내 띠 없이 우리 학교 앱처럼 보여요</li><li>1·2차시 계정 그대로 · 새 가입 없음 · 무료</li></ul></div>
+  </div>
+  <div class="grid3" style="margin-top:12px">
+    <div class="card" style="border-top:6px solid #2F6FD1"><h3>🌐 신청 화면 → GitHub Pages</h3><p><b>이사 가요</b>. index.html 한 파일</p></div>
+    <div class="card" style="border-top:6px solid var(--orange)"><h3>⚙️ Apps Script</h3><p><b>그대로</b>. 신청 저장, 교사용 확인 페이지(?page=admin)</p></div>
+    <div class="card" style="border-top:6px solid #1E7F4F"><h3>📊 구글 시트</h3><p><b>그대로</b>. 상담신청</p></div>
+  </div>
+  <div class="note warn" style="margin-top:12px"><b>교사용 확인 페이지는 이사하지 않아요</b>신청 목록이 보이는 화면은 구글 안에 두고, 비밀번호를 아는 담당 선생님만 엽니다.</div>
+
+  <h2 class="sec">실습 3-1 GitHub Pages용으로 바꾸기</h2>
+  <p class="small" style="margin-bottom:10px">Apps Script 안에서 쓰던 index.html은 <code>google.script.run</code>을 써서 구글 안에서만 저장돼요. 키오스크를 만든 AI 대화창에 아래 문장을 이어서 보내면 GitHub용 Code.gs와 index.html을 받을 수 있어요.</p>
+  <div class="code-wrap"><button class="copy" data-copyfrom="gkOut">복사</button><div class="code prompt" id="gkOut">지금 만든 상담 키오스크의 신청 화면만 GitHub Pages에 올리고 싶어. 구조를 이렇게 바꿔 줘.
+- Code.gs: POST(JSON 본문 {classroom, name, target, category})를 받아 '상담신청' 시트에 [신청일시, 학년반, 이름(없으면 '(익명)'), 대상, 분류, '대기']로 저장하고 {ok, message} JSON으로 답하기. 빈칸은 거부. 교사용 확인 페이지(?page=admin)와 비밀번호는 지금처럼 Apps Script에 그대로.
+- 신청 화면: GitHub 저장소에 올릴 index.html 한 파일. 디자인과 순서는 지금 그대로 두고, 맨 위 const SCRIPT_URL = '웹앱 주소' 한 줄만 바꾸면 되게. google.script.run 대신 fetch를 쓰고, POST는 Content-Type을 text/plain으로 보내 CORS 오류가 나지 않게.
+- Apps Script 새 버전 배포(액세스: 모든 사용자) → index.html 저장 → GitHub 업로드 순서로 알려 줘.</div></div>
+  <h2 class="sec">AI가 막힐 때 · GitHub Pages용 예비 코드</h2>
+  <p class="small" style="margin-bottom:10px">실습 1의 시트 그대로 동작합니다. Code.gs는 Apps Script에(교사용 admin.html은 실습 2 것 그대로), index.html은 GitHub 저장소에 올려요.</p>
+  <div class="tabs" data-tabs="gcode"><button class="on" data-t="gk1">Code.gs (Apps Script)</button><button data-t="gk2">index.html (GitHub Pages)</button></div>
+  <div class="code-wrap" data-pane="gk1"><button class="copy" data-copyfrom="gk1">복사</button><div class="code" id="gk1"></div></div>
+  <div class="code-wrap" data-pane="gk2" hidden><button class="copy" data-copyfrom="gk2">복사</button><div class="code" id="gk2"></div></div>
+
+  <h2 class="sec">실습 3-2 GitHub Pages로 올리기</h2>
+  <div class="twocol">
+    <div class="steps" id="ghSteps1">
+      <label class="step"><input type="checkbox" style="display:none"><div class="n">1</div><div><h3>Apps Script 새 버전 배포</h3><p>새 Code.gs 붙여 넣기 → [배포 관리 › ✏️ 수정 › 새 버전]. 액세스 <b>모든 사용자</b> → 웹 앱 URL(…/exec) 복사</p></div></label>
+      <label class="step"><input type="checkbox" style="display:none"><div class="n">2</div><div><h3>index.html 저장</h3><p>메모장에 GitHub용 화면 코드 붙여 넣기 → SCRIPT_URL 자리에 URL → '모든 파일', UTF-8로 <b>index.html</b> 저장</p></div></label>
+      <label class="step"><input type="checkbox" style="display:none"><div class="n">3</div><div><h3>새 저장소 만들고 올리기</h3><p>이름 예: jisan-counsel · <b>Public</b> → Create → <b>uploading an existing file</b>(또는 Add file › Upload files)로 index.html 끌어다 놓기 → Commit changes</p><div class="acts"><a class="go" href="https://github.com/new" target="_blank" rel="noopener">🐙 새 저장소 만들기</a></div></div></label>
+      <label class="step"><input type="checkbox" style="display:none"><div class="n">4</div><div><h3>Pages 켜기</h3><p>Settings › Pages › Branch: <b>main</b> / <b>(root)</b> › Save → 1–2분 뒤 <b>아이디.github.io/jisan-counsel</b></p></div></label>
+      <label class="step"><input type="checkbox" style="display:none"><div class="n">5</div><div><h3>폰으로 신청 2번</h3><p>GitHub 주소를 폰으로 열어 이름 넣고 1번, 익명으로 1번 → 시트에 '대기' 2줄 → 교사용 확인 페이지에서 [완료]</p></div></label>
+      <p class="small">단계를 누르면 완료 표시가 됩니다.</p>
+    </div>
+    <div class="steps">
+      <div class="note warn"><b>⚠️ 공개 저장소 = 코드가 다 보여요</b>무료 GitHub Pages는 저장소가 공개예요. 코드에 학생 이름 같은 개인정보를 적지 마세요. 지운 파일도 커밋 기록에 남아요.</div>
+      <div class="note info"><b>고칠 때는 두 곳</b>화면 → 저장소에 같은 이름(index.html)으로 다시 업로드 › Commit (1–2분 뒤 반영)<br>저장 방식 → Apps Script [배포 관리 › 새 버전]</div>
+      <div class="q"><small>생각해 보기</small><p>Apps Script에서 '새 배포'를 누르면 GitHub Pages 화면은 왜 고장 날까요?</p></div>
+    </div>
+  </div>
+
+  <h2 class="sec">GitHub Pages 오류 해결 도우미</h2>
+  <details><summary>GitHub 주소에서 신청했는데 시트에 안 들어와요</summary><div class="dbody">GitHub에 Apps Script용 index.html(<code>google.script.run</code>이 들어 있는 파일)을 올렸을 가능성이 커요. 실습 3-1의 <b>GitHub Pages용 index.html</b>(fetch 방식)으로 바꾸고, Code.gs도 GitHub용(doPost가 있는 것)인지 확인하세요.</div></details>
+  <details><summary>주소로 들어가면 404가 떠요</summary><div class="dbody">① 파일 이름이 정확히 <b>index.html</b>인지(메모장이 'index.html.txt'로 저장했을 수 있어요) ② Settings › Pages에서 Branch를 main / (root)로 Save했는지 ③ 저장소가 Public인지 확인하고, 1–2분 기다린 뒤 다시 열어 보세요.</div></details>
+  <details><summary>고쳐서 올렸는데 예전 화면이 나와요</summary><div class="dbody">반영에 1–2분 걸려요. 기다린 뒤 Ctrl+Shift+R(맥은 Cmd+Shift+R)로 강력 새로고침하세요. 저장소 Actions 탭에서 초록 체크가 뜨면 반영된 거예요.</div></details>
+  <details><summary>"저장하지 못했어요 (Failed to fetch)"가 떠요</summary><div class="dbody">SCRIPT_URL이 '…/exec'로 끝나는 웹 앱 URL인지, 앞뒤 따옴표가 지워지지 않았는지, Apps Script 액세스가 '모든 사용자'인지 확인하세요. 그래도 안 되면 F12 › Console의 빨간 문구를 AI에게 보내세요.</div></details>
+  <details><summary>Code.gs를 고쳤는데 그대로예요</summary><div class="dbody">Apps Script [배포 관리 › 수정 › 새 버전]으로 올려야 반영돼요. '새 배포'는 주소가 바뀌니 누르지 마세요.</div></details>
 </section>
 
 <!-- ================= 5 실습4 ================= -->
@@ -508,26 +556,13 @@ body.present .endbar{display:flex}
 
 <!-- ================= 8 GitHub Pages ================= -->
 <section class="ch" id="ch-8" data-i="8" data-name="실습 7–8 GitHub Pages 배포">
-  <div class="chead"><div class="bigno">08</div><div><span class="lvchip" style="background:var(--c8);color:#0E5C50">LV.8 · 4차시</span><h1>실습 7–8 GitHub Pages로 학교에 배포하기</h1><p class="sub">1·2차시에 배운 GitHub Pages로 등록 화면만 이사하고, 저장은 구글 시트에 그대로 둡니다.</p></div><button class="done-btn" data-done="8">다 했어요</button></div>
+  <div class="chead"><div class="bigno">08</div><div><span class="lvchip" style="background:var(--c8);color:#0E5C50">LV.8 · 4차시</span><h1>실습 7–8 GitHub Pages로 학교에 배포하기</h1><p class="sub">3차시 키오스크처럼 등록 화면만 GitHub Pages로 이사하고, 저장과 관리 화면은 구글에 그대로 둡니다.</p></div><button class="done-btn" data-done="8">다 했어요</button></div>
 
-  <h2 class="sec">왜 GitHub Pages까지 배포할까?</h2>
-  <div class="grid2">
-    <div class="card"><h3>⚙️ Apps Script 주소만 쓸 때</h3><p style="font-family:ui-monospace,monospace;font-size:.82rem;color:var(--navy);margin:4px 0 8px">script.google.com/macros/s/AKfycbx…(70자 넘게)…/exec</p><ul style="padding-left:18px"><li>주소가 길어 메신저·QR이 지저분해요</li><li>개인 계정이면 화면 위에 'Apps Script 사용자가 만든 앱' 안내가 붙어요</li><li>화면이 구글의 틀 안에 들어가 모양이 제한돼요</li></ul></div>
-    <div class="card" style="border:2px solid #2F6FD1"><h3>🌐 GitHub Pages로 올렸을 때</h3><p style="font-weight:900;color:var(--navy);margin:4px 0 8px">아이디.github.io/jisan-training</p><ul style="padding-left:18px"><li>짧은 주소, 깔끔한 QR</li><li>안내 띠 없이 우리 학교 앱처럼 보여요</li><li>1·2차시 계정 그대로 · 새 가입 없음 · 무료</li></ul></div>
-  </div>
-  <div class="note info" style="margin-top:12px"><b>꼭 해야 하나요?</b>교무실 몇 분만 쓰는 앱이면 Apps Script 주소로도 충분해요. 학교 전체·학부모·학생이 오래 쓸 앱이라면 GitHub Pages로 올리는 것이 좋아요. 데이터는 어느 쪽이든 선생님 구글 드라이브에 남습니다.</div>
-
-  <h2 class="sec">3층 건물에서 '홀'만 이사</h2>
-  <div class="grid3">
-    <div class="card" style="border-top:6px solid #2F6FD1"><h3>🌐 등록 화면 → GitHub Pages</h3><p><b>이사 가요</b>. index.html 한 파일</p></div>
-    <div class="card" style="border-top:6px solid var(--orange)"><h3>⚙️ Apps Script</h3><p><b>그대로</b>. 명단 보내 주기, 등록 저장, 관리 화면(?page=admin)</p></div>
-    <div class="card" style="border-top:6px solid #1E7F4F"><h3>📊 구글 시트</h3><p><b>그대로</b>. 명단 · 등록 · 연수목록</p></div>
-  </div>
-  <div class="note warn" style="margin-top:12px"><b>관리 화면은 이사하지 않아요</b>미등록자 명단이 보이는 화면은 구글 안에 두고 담당자만 엽니다(접근 권한 원칙).</div>
+  <div class="note info"><b>3차시 실습 3-1 · 3-2와 같은 순서예요</b>① AI에게 GitHub용 코드 받기 → ② Apps Script 새 버전 배포 → ③ index.html을 GitHub 저장소에 올리고 Pages 켜기. 이번엔 미등록자 명단이 보이는 관리 화면이 있으니 Code.gs의 비밀번호를 꼭 바꾸세요.</div>
 
   <h2 class="sec">실습 7 GitHub Pages용으로 화면 따로 받기</h2>
   <div class="code-wrap"><button class="copy" data-copyfrom="nOut">복사</button><div class="code prompt" id="nOut">지금 만든 연수 등록부의 등록 화면만 GitHub Pages에 올리고 싶어. 구조를 이렇게 바꿔 줘.
-- Code.gs: GET ?action=init → {names, trainings} JSON, POST(JSON 본문 {training, name, hours}) → {ok, message} JSON. 관리 화면(?page=admin)은 지금처럼 Apps Script에 그대로.
+- Code.gs: GET ?action=init → {names, trainings} JSON, POST(JSON 본문 {training, name, hours}) → {ok, message} JSON. 관리 화면(?page=admin)은 지금처럼 Apps Script에 그대로 두고 비밀번호를 맞혀야 보이게.
 - 등록 화면: GitHub 저장소에 올릴 index.html 한 파일. 맨 위 const SCRIPT_URL = '웹앱 주소' 한 줄만 바꾸면 되게. POST는 Content-Type을 text/plain으로 보내 CORS 오류가 나지 않게. 이름 같은 개인정보는 코드에 적지 말고 시트에서 불러오게.
 - 시트 구조는 그대로: 명단(이름, 부서), 등록(등록일시, 연수명, 이름, 이수시간), 연수목록(연수명, 마감일).
 - Apps Script 새 버전 배포 → index.html 저장 → GitHub 업로드 순서로 알려 줘.</div></div>
@@ -538,13 +573,6 @@ body.present .endbar{display:flex}
   <div class="tabs" data-tabs="ncode"><button class="on" data-t="nc1">Code.gs (Apps Script)</button><button data-t="nc2">index.html (GitHub Pages)</button></div>
   <div class="code-wrap" data-pane="nc1"><button class="copy" data-copyfrom="nc1">복사</button><div class="code" id="nc1"></div></div>
   <div class="code-wrap" data-pane="nc2" hidden><button class="copy" data-copyfrom="nc2">복사</button><div class="code" id="nc2"></div></div>
-
-  <h2 class="sec">상담 키오스크도 GitHub Pages로</h2>
-  <p class="small" style="margin-bottom:10px">3차시 키오스크도 같은 방식이에요. Apps Script의 Code.gs를 아래 것으로 바꾸고(교사용 admin.html은 실습 2 것 그대로), index.html은 맨 위 <b>SCRIPT_URL</b>만 바꿔 GitHub 저장소에 올리세요. 순서는 아래 실습 8과 같아요.</p>
-  <div class="tabs" data-tabs="gcode"><button class="on" data-t="gk1">Code.gs (Apps Script)</button><button data-t="gk2">index.html (GitHub Pages)</button></div>
-  <div class="code-wrap" data-pane="gk1"><button class="copy" data-copyfrom="gk1">복사</button><div class="code" id="gk1"></div></div>
-  <div class="code-wrap" data-pane="gk2" hidden><button class="copy" data-copyfrom="gk2">복사</button><div class="code" id="gk2"></div></div>
-  <div class="note warn" style="margin-top:12px"><b>⚠️ 그대로 올리면 저장이 안 돼요</b>Apps Script 안에서 쓰던 index.html은 <code>google.script.run</code>을 써서 구글 안에서만 동작해요. GitHub에는 꼭 위 <b>GitHub Pages용 index.html</b>(fetch 방식)을 올리세요.</div>
 
   <h2 class="sec">실습 8 GitHub Pages로 올리기</h2>
   <div class="twocol">
@@ -1680,7 +1708,7 @@ document.addEventListener('click',function(e){
 });
 
 /* ---------- 배포 단계 체크 ---------- */
-[].forEach.call(document.querySelectorAll('#deploySteps label.step, #ghSteps label.step'),function(l){
+[].forEach.call(document.querySelectorAll('#deploySteps label.step, #ghSteps1 label.step, #ghSteps label.step'),function(l){
   var cb=l.querySelector('input');
   cb.addEventListener('change',function(){l.style.background=cb.checked?'#E3F3EC':'';l.querySelector('.n').style.background=cb.checked?'#145C38':'';l.querySelector('.n').textContent=cb.checked?'✔':l.querySelector('.n').getAttribute('data-n');});
   l.querySelector('.n').setAttribute('data-n',l.querySelector('.n').textContent);
